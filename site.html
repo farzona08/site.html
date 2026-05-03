@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Farzona | Frontend Developer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: #0f172a;
+      color: white;
+    }
+
+    header {
+      padding: 40px;
+      text-align: center;
+      background: #1e293b;
+    }
+
+    nav {
+      text-align: center;
+      padding: 15px;
+      background: #020617;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+    }
+
+    section {
+      padding: 40px;
+      text-align: center;
+    }
+
+    .projects {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      border-radius: 10px;
+      width: 260px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    }
+
+    button {
+      padding: 10px;
+      margin-top: 10px;
+      border: none;
+      border-radius: 5px;
+      background: #22c55e;
+      color: white;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #16a34a;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #020617;
+    }
+
+    .links a {
+      display: block;
+      margin: 5px;
+      color: #22c55e;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Hi, I'm Farzona </h1>
+  <p>Frontend Developer </p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    I am a student at Inha University in Tashkent.  
+    I am learning frontend development and building real projects.  
+    My goal is to become a professional developer 
+  </p>
+</section>
+
+<section id="projects">
+  <h2>My Projects</h2>
+
+  <div class="projects">
+
+    <div class="card">
+      <h3>Todo App</h3>
+      <p>JavaScript task manager</p>
+      <button onclick="window.location.href='todo.html'">Open</button>
+    </div>
+
+    <div class="card">
+      <h3>Calculator</h3>
+      <p>Advanced calculator</p>
+      <button onclick="window.location.href='calculator.html'">Open</button>
+    </div>
+
+    <div class="card">
+      <h3>Portfolio Website</h3>
+      <p>This website you are viewing</p>
+      <button onclick="window.scrollTo(0,0)">Go Top</button>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Me</h2>
+
+  <p>Tashkent, Uzbekistan</p>
+  <p>Phone: +998 99 944 94 74</p>
+  <p>Email: khasanboeva.f@gmail.com</p>
+
+  <div class="links">
+    <a href="mailto:khasanboeva.f@gmail.com">Send Email</a>
+    <a href="https://github.com/USERNAME" target="_blank">GitHub</a>
+    <a href="https://instagram.com/khasanboeva.f" target="_blank">Instagram</a>
+    <a href="https://youtube.com/@farzonaas_world" target="_blank">YouTube</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Farzona</p>
+</footer>
+
+</body>
+</html>
