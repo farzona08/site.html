@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Calculator</title>
+  <style>
+    body { text-align:center; background:#111; color:white; }
+    input { width:200px; padding:10px; margin:10px; }
+    button { padding:10px; margin:5px; }
+  </style>
+</head>
+<body>
+
+<h1>Calculator</h1>
+
+<input id="result" readonly><br>
+
+<button onclick="add('1')">1</button>
+<button onclick="add('2')">2</button>
+<button onclick="add('3')">3</button><br>
+
+<button onclick="add('4')">4</button>
+<button onclick="add('5')">5</button>
+<button onclick="add('6')">6</button><br>
+
+<button onclick="add('7')">7</button>
+<button onclick="add('8')">8</button>
+<button onclick="add('9')">9</button><br>
+
+<button onclick="add('+')">+</button>
+<button onclick="add('-')">-</button>
+<button onclick="calc()">=</button>
+
+<script>
+function add(val){
+  document.getElementById("result").value += val;
+}
+function calc(){
+  let x = document.getElementById("result").value;
+  document.getElementById("result").value = eval(x);
+}
+</script>
+
+</body>
+</html>
