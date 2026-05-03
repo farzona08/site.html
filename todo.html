@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Todo App</title>
+  <style>
+    body { font-family: Arial; text-align: center; background: #111; color: white; }
+    input { padding: 10px; }
+    button { padding: 10px; margin-left: 5px; }
+    li { margin: 10px; }
+  </style>
+</head>
+<body>
+
+<h1>Todo App</h1>
+
+<input id="task" placeholder="Enter task">
+<button onclick="addTask()">Add</button>
+
+<ul id="list"></ul>
+
+<script>
+function addTask() {
+  let task = document.getElementById("task").value;
+  let li = document.createElement("li");
+  li.innerHTML = task + " <button onclick='this.parentElement.remove()'>❌</button>";
+  document.getElementById("list").appendChild(li);
+}
+</script>
+
+</body>
+</html>
